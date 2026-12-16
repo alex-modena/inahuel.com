@@ -1,0 +1,8 @@
+/* Recorrido BIM autónomo: no utiliza API, no simula métricas reales. */
+(()=>{const reduced=matchMedia('(prefers-reduced-motion: reduce)');document.querySelectorAll('[data-nia-panel]').forEach(panel=>{
+ const controls=[...panel.querySelectorAll('[data-nia-layer]')], groups=[...panel.querySelectorAll('.discipline')], pause=panel.querySelector('.nia-auto'),status=panel.querySelector('.nia-status');let index=0,playing=!reduced.matches,visible=false,timer;
+ function select(i){index=i;const b=controls[i],k=b.dataset.niaLayer;controls.forEach((el,n)=>{el.classList.toggle('active',n===i);el.setAttribute('aria-pressed',String(n===i))});groups.forEach(g=>{g.classList.toggle('dimmed',k!=='all'&&g.dataset.layer!==k);g.classList.toggle('emphasized',k!=='all'&&g.dataset.layer===k)});status.textContent=k==='all'?'Todas las especialidades':'Enfoque: '+b.textContent.trim();}
+ function sync(){clearInterval(timer);pause.setAttribute('aria-pressed',String(playing));pause.textContent=playing?'Ⅱ Pausar recorrido':'▶ Iniciar recorrido';panel.classList.toggle('is-playing',playing);panel.classList.toggle('is-visible',visible&&!document.hidden);if(playing&&visible&&!document.hidden)timer=setInterval(()=>select((index+1)%controls.length),5000);}
+ controls.forEach((b,i)=>b.addEventListener('click',()=>{playing=false;select(i);sync()}));pause.addEventListener('click',()=>{playing=!playing;sync()});
+ if('IntersectionObserver'in window){new IntersectionObserver(es=>{visible=es[0].isIntersecting;sync()},{threshold:.18}).observe(panel)}else{visible=true;sync()};document.addEventListener('visibilitychange',sync);reduced.addEventListener?.('change',e=>{if(e.matches){playing=false;sync()}});select(0);sync();
+});})();

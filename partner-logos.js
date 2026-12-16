@@ -1,0 +1,3 @@
+
+/* Logos: primero copia local si existe; si no, fuente original. */
+(function(){document.querySelectorAll('.partner-mark').forEach(function(mark){var im=mark.querySelector('img');var urls=[im.dataset.local,im.dataset.remote].filter(Boolean);var n=0;function advance(){if(n>=urls.length){if(im.dataset.fallback){im.src=im.dataset.fallback;im.onload=function(){mark.classList.add('loaded')};im.onerror=function(){mark.classList.remove('loaded')};}return;}var probe=new Image();probe.referrerPolicy='no-referrer';probe.onload=function(){if(probe.naturalWidth>0){im.onload=function(){mark.classList.add('loaded')};im.onerror=advance;im.src=probe.src;}else advance();};probe.onerror=advance;probe.src=urls[n++];}advance();});})();
