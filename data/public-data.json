@@ -2,7 +2,7 @@
   "market_checked": "2026-12-17",
   "news_checked": "2026-12-17",
   "market_status": "BCCh oficial · 4/4 comprobados · 4/4 por API. Se conservan valores previos cuando no hay confirmación.",
-  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 12 nuevas incorporadas; 35 enlaces comprobados; 19/25 fuentes con enlaces detectados.",
+  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 12 nuevas incorporadas; 36 enlaces comprobados; 19/25 fuentes con enlaces detectados.",
   "market": {
     "dolar": [
       {
@@ -549,6 +549,20 @@
       "archive": false
     },
     {
+      "category": "Construcción",
+      "image": "newsbuilding",
+      "source": "WIRED en español",
+      "date": "2026-12-17",
+      "title": "Aston Martin rompió su acuerdo de F1 con un fabricante de drones militares tras revelarse sus vínculos con Israel",
+      "summary": "En redes sociales, la colaboración de Aston Martin con Ondas se convirtió en un asunto serio. El acuerdo prometía un intercambio de…",
+      "url": "https://es.wired.com/articulos/aston-martin-rompio-su-acuerdo-de-f1-con-un-fabricante-de-drones-militares-tras-revelarse-sus-vinculos-con-israel",
+      "excerpt": true,
+      "lang": "es",
+      "verified": "2026-12-17",
+      "tier": "media",
+      "archive": false
+    },
+    {
       "category": "Energía",
       "image": "energy",
       "source": "SEC Chile",
@@ -574,20 +588,6 @@
       "lang": "es",
       "verified": "2026-12-17",
       "tier": "media",
-      "archive": false
-    },
-    {
-      "source": "Revista EMB Construcción",
-      "date": "2026-12-15",
-      "title": "Construcción y temperaturas extremas: planificación de faenas",
-      "summary": "El artículo aborda la seguridad laboral y el uso de maquinaria para reducir la exigencia física de determinadas operaciones durante episodios térmicos extremos.",
-      "url": "https://www.emb.cl/construccion/noticia.mvc?ni=como-la-maquinaria-puede-ayudar-ante-el-desafio-de-construir-bajo-temperaturas-extremas&nid=20261215w3",
-      "category": "Construcción",
-      "image": "newsbuilding",
-      "tier": "sector",
-      "lang": "es",
-      "editorial": true,
-      "verified": "2026-12-16",
       "archive": false
     },
     {
@@ -742,6 +742,20 @@
       "lang": "en",
       "verified": "2026-12-17",
       "tier": "sector",
+      "archive": false
+    },
+    {
+      "source": "Revista EMB Construcción",
+      "date": "2026-12-15",
+      "title": "Construcción y temperaturas extremas: planificación de faenas",
+      "summary": "El artículo aborda la seguridad laboral y el uso de maquinaria para reducir la exigencia física de determinadas operaciones durante episodios térmicos extremos.",
+      "url": "https://www.emb.cl/construccion/noticia.mvc?ni=como-la-maquinaria-puede-ayudar-ante-el-desafio-de-construir-bajo-temperaturas-extremas&nid=20261215w3",
+      "category": "Construcción",
+      "image": "newsbuilding",
+      "tier": "sector",
+      "lang": "es",
+      "editorial": true,
+      "verified": "2026-12-16",
       "archive": false
     },
     {
@@ -967,20 +981,6 @@
       "lang": "es",
       "verified": "2026-12-17",
       "tier": "official",
-      "archive": false
-    },
-    {
-      "category": "Construcción",
-      "image": "newsbuilding",
-      "source": "IEEE Spectrum",
-      "date": "2026-11-28",
-      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
-      "summary": "Read Danica Radovanović’s poem from the December 2026 issue",
-      "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
-      "excerpt": true,
-      "lang": "en",
-      "verified": "2026-12-17",
-      "tier": "sector",
       "archive": false
     }
   ],
