@@ -1,10 +1,14 @@
 window.NAHUEL_PUBLIC_DATA={
-  "market_checked": "2026-12-16",
-  "news_checked": "2026-12-16",
+  "market_checked": "2026-12-17",
+  "news_checked": "2026-12-17",
   "market_status": "BCCh oficial · 4/4 comprobados · 4/4 por API. Se conservan valores previos cuando no hay confirmación.",
-  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 14 nuevas incorporadas; 37 enlaces comprobados; 19/25 fuentes con enlaces detectados.",
+  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 12 nuevas incorporadas; 35 enlaces comprobados; 19/25 fuentes con enlaces detectados.",
   "market": {
     "dolar": [
+      {
+        "date": "2026-12-17",
+        "value": 1009.79
+      },
       {
         "date": "2026-12-16",
         "value": 1023.86
@@ -136,6 +140,10 @@ window.NAHUEL_PUBLIC_DATA={
     ],
     "euro": [
       {
+        "date": "2026-12-17",
+        "value": 1077.68
+      },
+      {
         "date": "2026-12-16",
         "value": 1102.58
       },
@@ -265,6 +273,10 @@ window.NAHUEL_PUBLIC_DATA={
       }
     ],
     "uf": [
+      {
+        "date": "2026-12-17",
+        "value": 41566.06
+      },
       {
         "date": "2026-12-16",
         "value": 41558.04
@@ -440,10 +452,6 @@ window.NAHUEL_PUBLIC_DATA={
       {
         "date": "2026-11-03",
         "value": 41263.57
-      },
-      {
-        "date": "2026-11-02",
-        "value": 41258.26
       }
     ],
     "utm": [
@@ -527,6 +535,20 @@ window.NAHUEL_PUBLIC_DATA={
   },
   "news": [
     {
+      "category": "Normativa",
+      "image": "newsnorm",
+      "source": "IEEE Standards Association",
+      "date": "2026-12-17",
+      "title": "From Principles to Practice: Understanding IEEE 7014",
+      "summary": "Ask any two people how they feel about empathy and you will get answers that are as different as they are passionate.…",
+      "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7014",
+      "excerpt": true,
+      "lang": "en",
+      "verified": "2026-12-17",
+      "tier": "official",
+      "archive": false
+    },
+    {
       "category": "Energía",
       "image": "energy",
       "source": "SEC Chile",
@@ -536,7 +558,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.sec.cl/sec-invita-a-ciudadania-a-activar-su-casilla-unica-ante-el-inicio-de-notificaciones-digitales-el-proximo-mes",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "official",
       "archive": false
     },
@@ -550,22 +572,8 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/la-ia-ya-nos-esta-ayudando-a-descubrir-nuevos-superconductores-los-materiales-clave-para-la-computacion-del-futuro",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "media",
-      "archive": false
-    },
-    {
-      "category": "Normativa",
-      "image": "newsnorm",
-      "source": "IEEE Spectrum",
-      "date": "2026-12-16",
-      "title": "Meet the IEEE Future Tech Explorers Challenge Champions",
-      "summary": "The winning projects for kids cover robotics and renewable energy",
-      "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
-      "excerpt": true,
-      "lang": "en",
-      "verified": "2026-12-16",
-      "tier": "sector",
       "archive": false
     },
     {
@@ -648,7 +656,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/la-ambiciosa-apuesta-de-meta-por-los-centros-de-datos-no-esta-saliendo-segun-lo-previsto",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "media",
       "archive": false
     },
@@ -662,22 +670,22 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/rusia-utilizo-ia-para-reclutar-a-latinoamericanos-y-enviarlos-a-la-guerra-revela-anthropic",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "media",
       "archive": false
     },
     {
-      "category": "IA",
-      "image": "newsai",
-      "source": "MIT Technology Review en español",
+      "category": "Normativa",
+      "image": "newsnorm",
+      "source": "IEEE Spectrum",
       "date": "2026-12-16",
-      "title": "La infraestructura híbrida gana terreno a la nube pública impulsada por la IA",
-      "summary": "Descubre por qué la IA y la ciberseguridad impulsan el auge de la infraestructura híbrida y cómo optimizar la gestión de datos…",
-      "url": "https://www.technologyreview.es/article/la-infraestructura-hibrida-gana-terreno-a-la-nube-publica-impulsada-por-la-ia",
+      "title": "Meet the IEEE Future Tech Explorers Challenge Champions",
+      "summary": "The winning projects for kids cover robotics and renewable energy",
+      "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
       "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-16",
-      "tier": "media",
+      "lang": "en",
+      "verified": "2026-12-17",
+      "tier": "sector",
       "archive": false
     },
     {
@@ -690,7 +698,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7012-and-myterms",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "official",
       "archive": false
     },
@@ -704,7 +712,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/argentina-y-ee-uu-firman-un-pacto-de-prosperidad-tecnologica-que-apunta-a-la-ia-los-minerales-criticos-y-el-espacio",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "media",
       "archive": false
     },
@@ -718,7 +726,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/cuanta-energia-se-necesita-para-hacer-realidad-el-sueno-de-musk-de-crear-un-centro-de-datos-en-el-espacio",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "media",
       "archive": false
     },
@@ -732,7 +740,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "sector",
       "archive": false
     },
@@ -760,7 +768,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.coordinador.cl/novedades/coordinador-electrico-instruye-medidas-para-resguardar-la-seguridad-del-sistema-y-normalizar-la-operacion-de-pmgd",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "official",
       "archive": false
     },
@@ -774,7 +782,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/alejandro-planas-el-empresario-tecnologico-detras-de-escala-24x7",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "media",
       "archive": false
     },
@@ -788,7 +796,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/el-primer-eclipse-solar-de-2027-formara-un-anillo-de-fuego-sobre-sudamerica-donde-cuando-y-como-verlo",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "media",
       "archive": false
     },
@@ -802,7 +810,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "sector",
       "archive": false
     },
@@ -816,7 +824,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7010-and-measuring-human-well-being",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "official",
       "archive": false
     },
@@ -830,7 +838,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.technologyreview.es/article/las-gasolineras-podrian-cerrar-en-gran-parte-sin-perjudicar-a-los-coches-de-combustion",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "media",
       "archive": false
     },
@@ -844,7 +852,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "sector",
       "archive": false
     },
@@ -858,7 +866,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/future-proof-careers-ai",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "sector",
       "archive": false
     },
@@ -872,7 +880,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.technologyreview.es/article/el-informe-ai-2027-anticipo-el-fin-del-mundo-y-sus-previsiones-tecnicas-van-camino-de-cumplirse",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "media",
       "archive": false
     },
@@ -886,7 +894,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.coordinador.cl/novedades/coordinador-electrico-presenta-procedimiento-para-verificar-capacidades-de-nuevas-tecnologias-que-contribuiran-a-la-seguridad-del-sistema-electrico",
       "excerpt": false,
       "lang": "es",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "official",
       "editorial": true,
       "archive": false
@@ -915,7 +923,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7009-and-fail-safe-design-for-autonomous-systems",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "official",
       "archive": false
     },
@@ -943,7 +951,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.technologyreview.es/article/la-energia-solar-y-la-eolica-se-complementan-para-abaratar-la-red-electrica",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "media",
       "archive": false
     },
@@ -957,7 +965,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.coordinador.cl/novedades/coordinador-electrico-nacional-selecciona-nueva-directora-de-la-unidad-de-innovacion",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "official",
       "archive": false
     },
@@ -971,16 +979,16 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-16",
+      "verified": "2026-12-17",
       "tier": "sector",
       "archive": false
     }
   ],
   "market_series_checked": {
-    "dolar": "2026-12-16",
-    "euro": "2026-12-16",
-    "uf": "2026-12-16",
-    "utm": "2026-12-16"
+    "dolar": "2026-12-17",
+    "euro": "2026-12-17",
+    "uf": "2026-12-17",
+    "utm": "2026-12-17"
   }
 }
 ;
