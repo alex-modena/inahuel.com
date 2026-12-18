@@ -1,10 +1,14 @@
 window.NAHUEL_PUBLIC_DATA={
-  "market_checked": "2026-12-17",
-  "news_checked": "2026-12-17",
+  "market_checked": "2026-12-18",
+  "news_checked": "2026-12-18",
   "market_status": "BCCh oficial · 4/4 comprobados · 4/4 por API. Se conservan valores previos cuando no hay confirmación.",
-  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 12 nuevas incorporadas; 36 enlaces comprobados; 19/25 fuentes con enlaces detectados.",
+  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 15 nuevas incorporadas; 39 enlaces comprobados; 19/25 fuentes con enlaces detectados.",
   "market": {
     "dolar": [
+      {
+        "date": "2026-12-18",
+        "value": 1012.7
+      },
       {
         "date": "2026-12-17",
         "value": 1009.79
@@ -140,6 +144,10 @@ window.NAHUEL_PUBLIC_DATA={
     ],
     "euro": [
       {
+        "date": "2026-12-18",
+        "value": 1084.96
+      },
+      {
         "date": "2026-12-17",
         "value": 1077.68
       },
@@ -273,6 +281,10 @@ window.NAHUEL_PUBLIC_DATA={
       }
     ],
     "uf": [
+      {
+        "date": "2026-12-18",
+        "value": 41574.08
+      },
       {
         "date": "2026-12-17",
         "value": 41566.06
@@ -448,10 +460,6 @@ window.NAHUEL_PUBLIC_DATA={
       {
         "date": "2026-11-04",
         "value": 41268.88
-      },
-      {
-        "date": "2026-11-03",
-        "value": 41263.57
       }
     ],
     "utm": [
@@ -535,6 +543,34 @@ window.NAHUEL_PUBLIC_DATA={
   },
   "news": [
     {
+      "category": "Construcción",
+      "image": "newsbuilding",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-18",
+      "title": "Tonga’s Underwater Geothermal Power Gamble",
+      "summary": "Seafloor geothermal avoids natural and geopolitical disasters",
+      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+      "excerpt": true,
+      "lang": "en",
+      "verified": "2026-12-18",
+      "tier": "sector",
+      "archive": false
+    },
+    {
+      "category": "IA",
+      "image": "newsai",
+      "source": "MIT Technology Review en español",
+      "date": "2026-12-18",
+      "title": "Los centros de datos de IA recurren a motores de gas que disparan las emisiones de metano",
+      "summary": "Descubre por qué los centros de datos para IA recurren a motores de combustión aislados de la red y cómo dispararán las…",
+      "url": "https://www.technologyreview.es/article/los-centros-de-datos-de-ia-recurren-a-motores-de-gas-que-disparan-las-emisiones-de-metano",
+      "excerpt": true,
+      "lang": "es",
+      "verified": "2026-12-18",
+      "tier": "media",
+      "archive": false
+    },
+    {
       "category": "Normativa",
       "image": "newsnorm",
       "source": "IEEE Standards Association",
@@ -544,49 +580,21 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7014",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "official",
-      "archive": false
-    },
-    {
-      "category": "Construcción",
-      "image": "newsbuilding",
-      "source": "WIRED en español",
-      "date": "2026-12-17",
-      "title": "Aston Martin rompió su acuerdo de F1 con un fabricante de drones militares tras revelarse sus vínculos con Israel",
-      "summary": "En redes sociales, la colaboración de Aston Martin con Ondas se convirtió en un asunto serio. El acuerdo prometía un intercambio de…",
-      "url": "https://es.wired.com/articulos/aston-martin-rompio-su-acuerdo-de-f1-con-un-fabricante-de-drones-militares-tras-revelarse-sus-vinculos-con-israel",
-      "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-17",
-      "tier": "media",
       "archive": false
     },
     {
       "category": "Energía",
       "image": "energy",
-      "source": "SEC Chile",
-      "date": "2026-12-16",
-      "title": "SEC invita a ciudadanía a activar su Casilla Única ante el inicio de notificaciones digitales el próximo mes",
-      "summary": "La Superintendencia de Electricidad y Combustibles, SEC, llamó a la ciudadanía, especialmente a aquellos que realizan gestiones ante dicho organismo, a activar…",
-      "url": "https://www.sec.cl/sec-invita-a-ciudadania-a-activar-su-casilla-unica-ante-el-inicio-de-notificaciones-digitales-el-proximo-mes",
-      "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-17",
-      "tier": "official",
-      "archive": false
-    },
-    {
-      "category": "IA",
-      "image": "newsai",
       "source": "WIRED en español",
-      "date": "2026-12-16",
-      "title": "La IA ya nos está ayudando a descubrir nuevos superconductores, los materiales clave para la computación del futuro",
-      "summary": "Investigadores de la Universidad de Cornell utilizaron IA para descubrir una nueva familia de superconductores e identificar más de 1,000 candidatos.",
-      "url": "https://es.wired.com/articulos/la-ia-ya-nos-esta-ayudando-a-descubrir-nuevos-superconductores-los-materiales-clave-para-la-computacion-del-futuro",
+      "date": "2026-12-17",
+      "title": "Solsticio de diciembre de 2026: todo lo que debes saber sobre este fenómeno astronómico",
+      "summary": "Con la llegada del solsticio 2026, la inclinación de la Tierra dará lugar al día más corto del año en el hemisferio…",
+      "url": "https://es.wired.com/articulos/solsticio-de-diciembre-de-2026-todo-lo-que-debes-saber-sobre-este-fenomeno-astronomico",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "media",
       "archive": false
     },
@@ -647,6 +655,34 @@ window.NAHUEL_PUBLIC_DATA={
       "archive": false
     },
     {
+      "category": "Construcción",
+      "image": "newsbuilding",
+      "source": "WIRED en español",
+      "date": "2026-12-17",
+      "title": "Aston Martin rompió su acuerdo de F1 con un fabricante de drones militares tras revelarse sus vínculos con Israel",
+      "summary": "En redes sociales, la colaboración de Aston Martin con Ondas se convirtió en un asunto serio. El acuerdo prometía un intercambio de…",
+      "url": "https://es.wired.com/articulos/aston-martin-rompio-su-acuerdo-de-f1-con-un-fabricante-de-drones-militares-tras-revelarse-sus-vinculos-con-israel",
+      "excerpt": true,
+      "lang": "es",
+      "verified": "2026-12-18",
+      "tier": "media",
+      "archive": false
+    },
+    {
+      "category": "Energía",
+      "image": "energy",
+      "source": "SEC Chile",
+      "date": "2026-12-16",
+      "title": "SEC invita a ciudadanía a activar su Casilla Única ante el inicio de notificaciones digitales el próximo mes",
+      "summary": "La Superintendencia de Electricidad y Combustibles, SEC, llamó a la ciudadanía, especialmente a aquellos que realizan gestiones ante dicho organismo, a activar…",
+      "url": "https://www.sec.cl/sec-invita-a-ciudadania-a-activar-su-casilla-unica-ante-el-inicio-de-notificaciones-digitales-el-proximo-mes",
+      "excerpt": true,
+      "lang": "es",
+      "verified": "2026-12-18",
+      "tier": "official",
+      "archive": false
+    },
+    {
       "category": "Energía",
       "image": "energy",
       "source": "WIRED en español",
@@ -656,7 +692,21 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/la-ambiciosa-apuesta-de-meta-por-los-centros-de-datos-no-esta-saliendo-segun-lo-previsto",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
+      "tier": "media",
+      "archive": false
+    },
+    {
+      "category": "IA",
+      "image": "newsai",
+      "source": "WIRED en español",
+      "date": "2026-12-16",
+      "title": "La IA ya nos está ayudando a descubrir nuevos superconductores, los materiales clave para la computación del futuro",
+      "summary": "Investigadores de la Universidad de Cornell utilizaron IA para descubrir una nueva familia de superconductores e identificar más de 1,000 candidatos.",
+      "url": "https://es.wired.com/articulos/la-ia-ya-nos-esta-ayudando-a-descubrir-nuevos-superconductores-los-materiales-clave-para-la-computacion-del-futuro",
+      "excerpt": true,
+      "lang": "es",
+      "verified": "2026-12-18",
       "tier": "media",
       "archive": false
     },
@@ -670,7 +720,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/rusia-utilizo-ia-para-reclutar-a-latinoamericanos-y-enviarlos-a-la-guerra-revela-anthropic",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "media",
       "archive": false
     },
@@ -684,7 +734,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "sector",
       "archive": false
     },
@@ -698,7 +748,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7012-and-myterms",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "official",
       "archive": false
     },
@@ -712,7 +762,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/argentina-y-ee-uu-firman-un-pacto-de-prosperidad-tecnologica-que-apunta-a-la-ia-los-minerales-criticos-y-el-espacio",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "media",
       "archive": false
     },
@@ -726,7 +776,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/cuanta-energia-se-necesita-para-hacer-realidad-el-sueno-de-musk-de-crear-un-centro-de-datos-en-el-espacio",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "media",
       "archive": false
     },
@@ -740,7 +790,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "sector",
       "archive": false
     },
@@ -782,7 +832,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.coordinador.cl/novedades/coordinador-electrico-instruye-medidas-para-resguardar-la-seguridad-del-sistema-y-normalizar-la-operacion-de-pmgd",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "official",
       "archive": false
     },
@@ -796,7 +846,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/alejandro-planas-el-empresario-tecnologico-detras-de-escala-24x7",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "media",
       "archive": false
     },
@@ -810,7 +860,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/el-primer-eclipse-solar-de-2027-formara-un-anillo-de-fuego-sobre-sudamerica-donde-cuando-y-como-verlo",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "media",
       "archive": false
     },
@@ -824,7 +874,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "sector",
       "archive": false
     },
@@ -838,7 +888,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7010-and-measuring-human-well-being",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "official",
       "archive": false
     },
@@ -852,7 +902,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.technologyreview.es/article/las-gasolineras-podrian-cerrar-en-gran-parte-sin-perjudicar-a-los-coches-de-combustion",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "media",
       "archive": false
     },
@@ -866,7 +916,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "sector",
       "archive": false
     },
@@ -880,7 +930,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/future-proof-careers-ai",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "sector",
       "archive": false
     },
@@ -894,7 +944,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.technologyreview.es/article/el-informe-ai-2027-anticipo-el-fin-del-mundo-y-sus-previsiones-tecnicas-van-camino-de-cumplirse",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "media",
       "archive": false
     },
@@ -908,7 +958,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.coordinador.cl/novedades/coordinador-electrico-presenta-procedimiento-para-verificar-capacidades-de-nuevas-tecnologias-que-contribuiran-a-la-seguridad-del-sistema-electrico",
       "excerpt": false,
       "lang": "es",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "official",
       "editorial": true,
       "archive": false
@@ -937,58 +987,16 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7009-and-fail-safe-design-for-autonomous-systems",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-17",
-      "tier": "official",
-      "archive": false
-    },
-    {
-      "source": "Revista Gerencia",
-      "date": "2026-12-03",
-      "title": "ENAP e IGNIS estudian suministro para centros de datos",
-      "summary": "El acuerdo no vinculante examina la factibilidad de combinar generación eólica y térmica para futuros centros de datos en Magallanes.",
-      "url": "https://www.gerencia.cl/data-center/enap-firma-un-memorandum-de-entendimiento-con-ignis-para-evaluar-el-abastecimiento-energetico-de-data-centers/",
-      "category": "Energía",
-      "image": "energy",
-      "tier": "media",
-      "lang": "es",
-      "editorial": true,
-      "verified": "2026-12-16",
-      "archive": false
-    },
-    {
-      "category": "Energía",
-      "image": "energy",
-      "source": "MIT Technology Review en español",
-      "date": "2026-12-02",
-      "title": "La energía solar y la eólica se complementan para abaratar la red eléctrica",
-      "summary": "Descubre cómo la combinación de energía eólica y solar compensa sus ciclos naturales para crear una red eléctrica mucho más barata, estable…",
-      "url": "https://www.technologyreview.es/article/la-energia-solar-y-la-eolica-se-complementan-para-abaratar-la-red-electrica",
-      "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-17",
-      "tier": "media",
-      "archive": false
-    },
-    {
-      "category": "Energía",
-      "image": "energy",
-      "source": "Coordinador Eléctrico Nacional",
-      "date": "2026-12-01",
-      "title": "Coordinador Eléctrico Nacional selecciona nueva directora de la Unidad de Innovación",
-      "summary": "Rosa Serrano se incorpora a la organización y Paulina Tapia asume la Subgerencia de Estudios.",
-      "url": "https://www.coordinador.cl/novedades/coordinador-electrico-nacional-selecciona-nueva-directora-de-la-unidad-de-innovacion",
-      "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-17",
+      "verified": "2026-12-18",
       "tier": "official",
       "archive": false
     }
   ],
   "market_series_checked": {
-    "dolar": "2026-12-17",
-    "euro": "2026-12-17",
-    "uf": "2026-12-17",
-    "utm": "2026-12-17"
+    "dolar": "2026-12-18",
+    "euro": "2026-12-18",
+    "uf": "2026-12-18",
+    "utm": "2026-12-18"
   }
 }
 ;
