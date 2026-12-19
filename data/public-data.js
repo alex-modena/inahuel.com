@@ -1,8 +1,8 @@
 window.NAHUEL_PUBLIC_DATA={
-  "market_checked": "2026-12-18",
-  "news_checked": "2026-12-18",
+  "market_checked": "2026-12-19",
+  "news_checked": "2026-12-19",
   "market_status": "BCCh oficial · 4/4 comprobados · 4/4 por API. Se conservan valores previos cuando no hay confirmación.",
-  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 15 nuevas incorporadas; 40 enlaces comprobados; 19/25 fuentes con enlaces detectados.",
+  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 14 nuevas incorporadas; 40 enlaces comprobados; 18/25 fuentes con enlaces detectados.",
   "market": {
     "dolar": [
       {
@@ -282,6 +282,10 @@ window.NAHUEL_PUBLIC_DATA={
     ],
     "uf": [
       {
+        "date": "2026-12-19",
+        "value": 41582.1
+      },
+      {
         "date": "2026-12-18",
         "value": 41574.08
       },
@@ -456,10 +460,6 @@ window.NAHUEL_PUBLIC_DATA={
       {
         "date": "2026-11-05",
         "value": 41274.2
-      },
-      {
-        "date": "2026-11-04",
-        "value": 41268.88
       }
     ],
     "utm": [
@@ -552,7 +552,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/la-expansion-de-la-ia-lleva-a-barcelona-a-frenar-la-instalacion-de-nuevos-centros-de-datos",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "media",
       "archive": false
     },
@@ -566,7 +566,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/una-peticion-en-changeorg-busca-frenar-los-centros-de-datos-en-queretaro",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "media",
       "archive": false
     },
@@ -580,7 +580,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "sector",
       "archive": false
     },
@@ -594,7 +594,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "sector",
       "archive": false
     },
@@ -657,6 +657,20 @@ window.NAHUEL_PUBLIC_DATA={
     {
       "category": "IA",
       "image": "newsai",
+      "source": "WIRED en español",
+      "date": "2026-12-18",
+      "title": "Las 6 cosas que más nos impresionaron del GITEX 2026 en Dubái: de los robots que hacen la cama a los mapas que predicen incendios",
+      "summary": "Robots que hacen las tareas del hogar, agentes de IA que realizan trámites gubernamentales y sistemas de cirugía robótica fueron parte de…",
+      "url": "https://es.wired.com/articulos/las-6-cosas-que-mas-nos-impresionaron-del-gitex-2026-en-dubai-de-los-robots-que-hacen-la-cama-a-los-mapas-que-predicen-incendios",
+      "excerpt": true,
+      "lang": "es",
+      "verified": "2026-12-19",
+      "tier": "media",
+      "archive": false
+    },
+    {
+      "category": "IA",
+      "image": "newsai",
       "source": "MIT Technology Review en español",
       "date": "2026-12-18",
       "title": "Los centros de datos de IA recurren a motores de gas que disparan las emisiones de metano",
@@ -664,7 +678,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.technologyreview.es/article/los-centros-de-datos-de-ia-recurren-a-motores-de-gas-que-disparan-las-emisiones-de-metano",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "media",
       "archive": false
     },
@@ -678,7 +692,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7014",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "official",
       "archive": false
     },
@@ -692,7 +706,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/aston-martin-rompio-su-acuerdo-de-f1-con-un-fabricante-de-drones-militares-tras-revelarse-sus-vinculos-con-israel",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "media",
       "archive": false
     },
@@ -706,7 +720,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/solsticio-de-diciembre-de-2026-todo-lo-que-debes-saber-sobre-este-fenomeno-astronomico",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "media",
       "archive": false
     },
@@ -720,7 +734,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.sec.cl/sec-invita-a-ciudadania-a-activar-su-casilla-unica-ante-el-inicio-de-notificaciones-digitales-el-proximo-mes",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "official",
       "archive": false
     },
@@ -734,7 +748,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/la-ambiciosa-apuesta-de-meta-por-los-centros-de-datos-no-esta-saliendo-segun-lo-previsto",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "media",
       "archive": false
     },
@@ -748,7 +762,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/la-ia-ya-nos-esta-ayudando-a-descubrir-nuevos-superconductores-los-materiales-clave-para-la-computacion-del-futuro",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "media",
       "archive": false
     },
@@ -762,7 +776,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/rusia-utilizo-ia-para-reclutar-a-latinoamericanos-y-enviarlos-a-la-guerra-revela-anthropic",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "media",
       "archive": false
     },
@@ -776,7 +790,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "sector",
       "archive": false
     },
@@ -790,7 +804,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7012-and-myterms",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "official",
       "archive": false
     },
@@ -804,7 +818,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/argentina-y-ee-uu-firman-un-pacto-de-prosperidad-tecnologica-que-apunta-a-la-ia-los-minerales-criticos-y-el-espacio",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "media",
       "archive": false
     },
@@ -818,7 +832,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/cuanta-energia-se-necesita-para-hacer-realidad-el-sueno-de-musk-de-crear-un-centro-de-datos-en-el-espacio",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "media",
       "archive": false
     },
@@ -832,7 +846,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "sector",
       "archive": false
     },
@@ -874,7 +888,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.coordinador.cl/novedades/coordinador-electrico-instruye-medidas-para-resguardar-la-seguridad-del-sistema-y-normalizar-la-operacion-de-pmgd",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "official",
       "archive": false
     },
@@ -888,7 +902,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/alejandro-planas-el-empresario-tecnologico-detras-de-escala-24x7",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "media",
       "archive": false
     },
@@ -902,7 +916,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/el-primer-eclipse-solar-de-2027-formara-un-anillo-de-fuego-sobre-sudamerica-donde-cuando-y-como-verlo",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "media",
       "archive": false
     },
@@ -916,7 +930,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "sector",
       "archive": false
     },
@@ -930,7 +944,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7010-and-measuring-human-well-being",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "official",
       "archive": false
     },
@@ -944,7 +958,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.technologyreview.es/article/las-gasolineras-podrian-cerrar-en-gran-parte-sin-perjudicar-a-los-coches-de-combustion",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "media",
       "archive": false
     },
@@ -958,7 +972,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "sector",
       "archive": false
     },
@@ -972,30 +986,16 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/future-proof-careers-ai",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-18",
+      "verified": "2026-12-19",
       "tier": "sector",
-      "archive": false
-    },
-    {
-      "category": "IA",
-      "image": "newsai",
-      "source": "MIT Technology Review en español",
-      "date": "2026-12-09",
-      "title": "AI 2027 auguró el fin de la humanidad en 2030: así van las predicciones de momento",
-      "summary": "El informe AI 2027 predijo el apocalipsis. Descubre si sus cálculos sobre el avance técnico, el gasto y la energía de la…",
-      "url": "https://www.technologyreview.es/article/el-informe-ai-2027-anticipo-el-fin-del-mundo-y-sus-previsiones-tecnicas-van-camino-de-cumplirse",
-      "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-18",
-      "tier": "media",
       "archive": false
     }
   ],
   "market_series_checked": {
-    "dolar": "2026-12-18",
-    "euro": "2026-12-18",
-    "uf": "2026-12-18",
-    "utm": "2026-12-18"
+    "dolar": "2026-12-19",
+    "euro": "2026-12-19",
+    "uf": "2026-12-19",
+    "utm": "2026-12-19"
   }
 }
 ;
