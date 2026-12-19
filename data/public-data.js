@@ -2,7 +2,7 @@ window.NAHUEL_PUBLIC_DATA={
   "market_checked": "2026-12-19",
   "news_checked": "2026-12-19",
   "market_status": "BCCh oficial · 4/4 comprobados · 4/4 por API. Se conservan valores previos cuando no hay confirmación.",
-  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 14 nuevas incorporadas; 40 enlaces comprobados; 18/25 fuentes con enlaces detectados.",
+  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 18 nuevas incorporadas; 44 enlaces comprobados; 19/25 fuentes con enlaces detectados.",
   "market": {
     "dolar": [
       {
@@ -697,6 +697,20 @@ window.NAHUEL_PUBLIC_DATA={
       "archive": false
     },
     {
+      "category": "Energía",
+      "image": "energy",
+      "source": "CNE",
+      "date": "2026-12-17",
+      "title": "Secretario ejecutivo de la CNE tiene una destacada participación en encuentro internacional sobre regulación y transición energética en París",
+      "summary": "Entre el 14 y 16 de diciembre, el secretario ejecutivo de la Comisión Nacional de Energía (CNE), Carlos Barría, participó en un…",
+      "url": "https://www.cne.cl/prensa/prensa-2026/12-diciembre-2026/secretario-ejecutivo-de-la-cne-tiene-una-destacada-participacion-en-encuentro-internacional-sobre-regulacion-y-transicion-energetica-en-paris/print",
+      "excerpt": true,
+      "lang": "en",
+      "verified": "2026-12-19",
+      "tier": "official",
+      "archive": false
+    },
+    {
       "category": "Construcción",
       "image": "newsbuilding",
       "source": "WIRED en español",
@@ -722,6 +736,20 @@ window.NAHUEL_PUBLIC_DATA={
       "lang": "es",
       "verified": "2026-12-19",
       "tier": "media",
+      "archive": false
+    },
+    {
+      "category": "Construcción",
+      "image": "newsbuilding",
+      "source": "CNE",
+      "date": "2026-12-16",
+      "title": "Chile y Bolivia avanzan en integración energética con participación de la Comisión Nacional de Energía",
+      "summary": "La Comisión Nacional de Energía (CNE) participó en el Diálogo Público-Privado de Alto Nivel entre Chile y Bolivia, realizado el miércoles 16…",
+      "url": "https://www.cne.cl/prensa/prensa-2026/12-diciembre-2026/chile-y-bolivia-avanzan-en-integracion-energetica-con-participacion-de-la-comision-nacional-de-energia/print",
+      "excerpt": true,
+      "lang": "en",
+      "verified": "2026-12-19",
+      "tier": "official",
       "archive": false
     },
     {
@@ -804,6 +832,20 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7012-and-myterms",
       "excerpt": true,
       "lang": "en",
+      "verified": "2026-12-19",
+      "tier": "official",
+      "archive": false
+    },
+    {
+      "category": "Energía",
+      "image": "energy",
+      "source": "CNE",
+      "date": "2026-12-15",
+      "title": "Agenda de Generación Eléctrica inicia trabajo colaborativo con participación de la CNE",
+      "summary": "La iniciativa público-privada busca identificar los principales desafíos del Sistema Eléctrico Nacional y definir medidas de corto, mediano y largo plazo para…",
+      "url": "https://www.cne.cl/prensa/prensa-2026/12-diciembre-2026/cne-participa-en-mesas-de-trabajo-de-la-agenda-de-generacion-electrica-impulsada-por-el-ministerio-de-energia",
+      "excerpt": true,
+      "lang": "es",
       "verified": "2026-12-19",
       "tier": "official",
       "archive": false
@@ -946,48 +988,6 @@ window.NAHUEL_PUBLIC_DATA={
       "lang": "en",
       "verified": "2026-12-19",
       "tier": "official",
-      "archive": false
-    },
-    {
-      "category": "IA",
-      "image": "newsai",
-      "source": "MIT Technology Review en español",
-      "date": "2026-12-10",
-      "title": "¿Qué pasará con las gasolineras cuando casi todos tengamos coches eléctricos?",
-      "summary": "Descubre qué pasará con las gasolineras cuando dominen los coches eléctricos y por qué muchas podrían cerrar antes de lo que crees…",
-      "url": "https://www.technologyreview.es/article/las-gasolineras-podrian-cerrar-en-gran-parte-sin-perjudicar-a-los-coches-de-combustion",
-      "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-19",
-      "tier": "media",
-      "archive": false
-    },
-    {
-      "category": "IA",
-      "image": "newsai",
-      "source": "IEEE Spectrum",
-      "date": "2026-12-09",
-      "title": "Nvidia and Emerald AI Debut Energy-Flexible Data Center",
-      "summary": "Nvidia and Emerald AI’s facility lowers power use when the grid is strained",
-      "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-      "excerpt": true,
-      "lang": "en",
-      "verified": "2026-12-19",
-      "tier": "sector",
-      "archive": false
-    },
-    {
-      "category": "Normativa",
-      "image": "newsnorm",
-      "source": "IEEE Spectrum",
-      "date": "2026-12-09",
-      "title": "How to Future-Proof Careers in the Age of AI",
-      "summary": "Tips for students who are rethinking their majors",
-      "url": "https://spectrum.ieee.org/future-proof-careers-ai",
-      "excerpt": true,
-      "lang": "en",
-      "verified": "2026-12-19",
-      "tier": "sector",
       "archive": false
     }
   ],
