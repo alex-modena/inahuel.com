@@ -2,7 +2,7 @@
   "market_checked": "2026-12-24",
   "news_checked": "2026-12-24",
   "market_status": "BCCh oficial · 4/4 comprobados · 4/4 por API. Se conservan valores previos cuando no hay confirmación.",
-  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 13 nuevas incorporadas; 38 enlaces comprobados; 19/25 fuentes con enlaces detectados.",
+  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 16 nuevas incorporadas; 44 enlaces comprobados; 20/25 fuentes con enlaces detectados.",
   "market": {
     "dolar": [
       {
@@ -836,7 +836,7 @@
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7014",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "tier": "official",
       "archive": false
     },
@@ -906,7 +906,7 @@
       "url": "https://www.sec.cl/sec-invita-a-ciudadania-a-activar-su-casilla-unica-ante-el-inicio-de-notificaciones-digitales-el-proximo-mes",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-23",
+      "verified": "2026-12-24",
       "tier": "official",
       "archive": false
     },
