@@ -2,7 +2,7 @@ window.NAHUEL_PUBLIC_DATA={
   "market_checked": "2026-12-26",
   "news_checked": "2026-12-26",
   "market_status": "BCCh oficial · 4/4 comprobados · 4/4 por API. Se conservan valores previos cuando no hay confirmación.",
-  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 8 nuevas incorporadas; 35 enlaces comprobados; 17/25 fuentes con enlaces detectados.",
+  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 15 nuevas incorporadas; 43 enlaces comprobados; 20/25 fuentes con enlaces detectados.",
   "market": {
     "dolar": [
       {
@@ -575,6 +575,20 @@ window.NAHUEL_PUBLIC_DATA={
   },
   "news": [
     {
+      "category": "Gestión",
+      "image": "newsdigital",
+      "source": "Coordinador Eléctrico Nacional",
+      "date": "2026-12-26",
+      "title": "Coordinador Eléctrico Nacional restablece funcionamiento de plataforma de gestión de proyectos tras incidente de ciberseguridad",
+      "summary": "Plataforma se encuentra activa y se reforzaron medidas de seguridad.",
+      "url": "https://www.coordinador.cl/novedades/coordinador-electrico-nacional-restablece-funcionamiento-de-plataforma-de-gestion-de-proyectos-tras-incidente-de-ciberseguridad",
+      "excerpt": true,
+      "lang": "es",
+      "verified": "2026-12-26",
+      "tier": "official",
+      "archive": false
+    },
+    {
       "category": "Energía",
       "image": "energy",
       "source": "Coordinador Eléctrico Nacional",
@@ -653,20 +667,6 @@ window.NAHUEL_PUBLIC_DATA={
       "category": "Automatización",
       "image": "newsdigital",
       "tier": "official",
-      "lang": "es",
-      "editorial": true,
-      "verified": "2026-12-16",
-      "archive": false
-    },
-    {
-      "source": "CChC",
-      "date": "2026-12-03",
-      "title": "MMC Value compara sistemas constructivos y sus costos",
-      "summary": "La plataforma permite comparar costos, tiempos de ejecución, reprocesos y residuos de soluciones industrializadas y tradicionales.",
-      "url": "https://cchc.cl/noticias/mmc-value-mide-el-valor-de-la-construccion-industrializada-vs-la-tradicional",
-      "category": "Gestión",
-      "image": "newsdigital",
-      "tier": "sector",
       "lang": "es",
       "editorial": true,
       "verified": "2026-12-16",
@@ -906,7 +906,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.sec.cl/sec-invita-a-ciudadania-a-activar-su-casilla-unica-ante-el-inicio-de-notificaciones-digitales-el-proximo-mes",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-25",
+      "verified": "2026-12-26",
       "tier": "official",
       "archive": false
     },
