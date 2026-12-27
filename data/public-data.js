@@ -1,8 +1,8 @@
 window.NAHUEL_PUBLIC_DATA={
-  "market_checked": "2026-12-26",
-  "news_checked": "2026-12-26",
+  "market_checked": "2026-12-27",
+  "news_checked": "2026-12-27",
   "market_status": "BCCh oficial · 4/4 comprobados · 4/4 por API. Se conservan valores previos cuando no hay confirmación.",
-  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 15 nuevas incorporadas; 43 enlaces comprobados; 20/25 fuentes con enlaces detectados.",
+  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 14 nuevas incorporadas; 43 enlaces comprobados; 19/25 fuentes con enlaces detectados.",
   "market": {
     "dolar": [
       {
@@ -314,6 +314,10 @@ window.NAHUEL_PUBLIC_DATA={
     ],
     "uf": [
       {
+        "date": "2026-12-27",
+        "value": 41646.35
+      },
+      {
         "date": "2026-12-26",
         "value": 41638.31
       },
@@ -488,10 +492,6 @@ window.NAHUEL_PUBLIC_DATA={
       {
         "date": "2026-11-13",
         "value": 41322.93
-      },
-      {
-        "date": "2026-11-12",
-        "value": 41316.06
       }
     ],
     "utm": [
@@ -584,8 +584,22 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.coordinador.cl/novedades/coordinador-electrico-nacional-restablece-funcionamiento-de-plataforma-de-gestion-de-proyectos-tras-incidente-de-ciberseguridad",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "official",
+      "archive": false
+    },
+    {
+      "category": "IA",
+      "image": "newsai",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-26",
+      "title": "Why Analog AI Chips Could Tame Data Center Energy",
+      "summary": "Engineers repurpose the low-power tech for large language models",
+      "url": "https://spectrum.ieee.org/analog-ai-chips",
+      "excerpt": true,
+      "lang": "en",
+      "verified": "2026-12-27",
+      "tier": "sector",
       "archive": false
     },
     {
@@ -598,22 +612,8 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.coordinador.cl/novedades/coordinador-adopta-medidas-preventivas-para-resguardar-la-seguridad-del-sistema-ante-acelerada-transformacion-tecnologica",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "official",
-      "archive": false
-    },
-    {
-      "category": "IA",
-      "image": "newsai",
-      "source": "WIRED en español",
-      "date": "2026-12-23",
-      "title": "Probé Hermes, un agente de IA que es extremadamente proactivo (me da miedo)",
-      "summary": "Los agentes de IA se están volviendo increíblemente inteligentes y muy capaces. Ahora quiero deshacerme de ellos.",
-      "url": "https://es.wired.com/articulos/probe-hermes-un-agente-de-ia-que-es-extremadamente-proactivo-me-da-miedo",
-      "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-26",
-      "tier": "media",
       "archive": false
     },
     {
@@ -626,22 +626,22 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/recurrent-neural-network",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "sector",
       "archive": false
     },
     {
       "category": "Construcción",
       "image": "newsbuilding",
-      "source": "IEEE Spectrum",
-      "date": "2026-12-18",
-      "title": "Tonga’s Underwater Geothermal Power Gamble",
-      "summary": "Seafloor geothermal avoids natural and geopolitical disasters",
-      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+      "source": "WIRED en español",
+      "date": "2026-12-17",
+      "title": "Aston Martin rompió su acuerdo de F1 con un fabricante de drones militares tras revelarse sus vínculos con Israel",
+      "summary": "En redes sociales, la colaboración de Aston Martin con Ondas se convirtió en un asunto serio. El acuerdo prometía un intercambio de…",
+      "url": "https://es.wired.com/articulos/aston-martin-rompio-su-acuerdo-de-f1-con-un-fabricante-de-drones-militares-tras-revelarse-sus-vinculos-con-israel",
       "excerpt": true,
-      "lang": "en",
-      "verified": "2026-12-26",
-      "tier": "sector",
+      "lang": "es",
+      "verified": "2026-12-27",
+      "tier": "media",
       "archive": false
     },
     {
@@ -689,6 +689,20 @@ window.NAHUEL_PUBLIC_DATA={
     {
       "category": "IA",
       "image": "newsai",
+      "source": "WIRED en español",
+      "date": "2026-12-23",
+      "title": "Probé Hermes, un agente de IA que es extremadamente proactivo (me da miedo)",
+      "summary": "Los agentes de IA se están volviendo increíblemente inteligentes y muy capaces. Ahora quiero deshacerme de ellos.",
+      "url": "https://es.wired.com/articulos/probe-hermes-un-agente-de-ia-que-es-extremadamente-proactivo-me-da-miedo",
+      "excerpt": true,
+      "lang": "es",
+      "verified": "2026-12-27",
+      "tier": "media",
+      "archive": false
+    },
+    {
+      "category": "IA",
+      "image": "newsai",
       "source": "IEEE Spectrum",
       "date": "2026-12-23",
       "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
@@ -696,7 +710,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "sector",
       "archive": false
     },
@@ -710,7 +724,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "sector",
       "archive": false
     },
@@ -724,7 +738,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.technologyreview.es/article/los-articulos-mas-leidos-de-2026-abordan-el-auge-de-la-ia-y-el-rechazo-a-los-centros-de-datos",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "media",
       "archive": false
     },
@@ -738,7 +752,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.cne.cl/prensa/prensa-2026/12-diciembre-2026/autoridades-de-energia-y-cne-abordan-prioridades-regulatorias-del-sector-electrico-para-2027",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "official",
       "archive": false
     },
@@ -752,7 +766,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.technologyreview.es/article/la-colaboracion-entre-corporaciones-y-startups-como-eje-para-impulsar-el-futuro-del-sistema-energetico",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "media",
       "archive": false
     },
@@ -766,7 +780,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/la-expansion-de-la-ia-lleva-a-barcelona-a-frenar-la-instalacion-de-nuevos-centros-de-datos",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "media",
       "archive": false
     },
@@ -780,7 +794,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/las-6-cosas-que-mas-nos-impresionaron-del-gitex-2026-en-dubai-de-los-robots-que-hacen-la-cama-a-los-mapas-que-predicen-incendios",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "media",
       "archive": false
     },
@@ -794,8 +808,22 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/una-peticion-en-changeorg-busca-frenar-los-centros-de-datos-en-queretaro",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "media",
+      "archive": false
+    },
+    {
+      "category": "Construcción",
+      "image": "newsbuilding",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-18",
+      "title": "Tonga’s Underwater Geothermal Power Gamble",
+      "summary": "Seafloor geothermal avoids natural and geopolitical disasters",
+      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+      "excerpt": true,
+      "lang": "en",
+      "verified": "2026-12-27",
+      "tier": "sector",
       "archive": false
     },
     {
@@ -808,7 +836,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "sector",
       "archive": false
     },
@@ -822,7 +850,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.technologyreview.es/article/los-centros-de-datos-de-ia-recurren-a-motores-de-gas-que-disparan-las-emisiones-de-metano",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "media",
       "archive": false
     },
@@ -836,7 +864,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7014",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "official",
       "archive": false
     },
@@ -850,22 +878,8 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.cne.cl/prensa/prensa-2026/12-diciembre-2026/secretario-ejecutivo-de-la-cne-tiene-una-destacada-participacion-en-encuentro-internacional-sobre-regulacion-y-transicion-energetica-en-paris/print",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "official",
-      "archive": false
-    },
-    {
-      "category": "Construcción",
-      "image": "newsbuilding",
-      "source": "WIRED en español",
-      "date": "2026-12-17",
-      "title": "Aston Martin rompió su acuerdo de F1 con un fabricante de drones militares tras revelarse sus vínculos con Israel",
-      "summary": "En redes sociales, la colaboración de Aston Martin con Ondas se convirtió en un asunto serio. El acuerdo prometía un intercambio de…",
-      "url": "https://es.wired.com/articulos/aston-martin-rompio-su-acuerdo-de-f1-con-un-fabricante-de-drones-militares-tras-revelarse-sus-vinculos-con-israel",
-      "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-26",
-      "tier": "media",
       "archive": false
     },
     {
@@ -878,7 +892,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/solsticio-de-diciembre-de-2026-todo-lo-que-debes-saber-sobre-este-fenomeno-astronomico",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "media",
       "archive": false
     },
@@ -892,7 +906,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.cne.cl/prensa/prensa-2026/12-diciembre-2026/chile-y-bolivia-avanzan-en-integracion-energetica-con-participacion-de-la-comision-nacional-de-energia/print",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "official",
       "archive": false
     },
@@ -906,7 +920,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.sec.cl/sec-invita-a-ciudadania-a-activar-su-casilla-unica-ante-el-inicio-de-notificaciones-digitales-el-proximo-mes",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "official",
       "archive": false
     },
@@ -920,7 +934,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/la-ambiciosa-apuesta-de-meta-por-los-centros-de-datos-no-esta-saliendo-segun-lo-previsto",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "media",
       "archive": false
     },
@@ -934,7 +948,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/la-ia-ya-nos-esta-ayudando-a-descubrir-nuevos-superconductores-los-materiales-clave-para-la-computacion-del-futuro",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "media",
       "archive": false
     },
@@ -948,7 +962,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/rusia-utilizo-ia-para-reclutar-a-latinoamericanos-y-enviarlos-a-la-guerra-revela-anthropic",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "media",
       "archive": false
     },
@@ -962,7 +976,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "sector",
       "archive": false
     },
@@ -976,7 +990,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7012-and-myterms",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "official",
       "archive": false
     },
@@ -990,7 +1004,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.cne.cl/prensa/prensa-2026/12-diciembre-2026/cne-participa-en-mesas-de-trabajo-de-la-agenda-de-generacion-electrica-impulsada-por-el-ministerio-de-energia",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "official",
       "archive": false
     },
@@ -1004,30 +1018,16 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/argentina-y-ee-uu-firman-un-pacto-de-prosperidad-tecnologica-que-apunta-a-la-ia-los-minerales-criticos-y-el-espacio",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-26",
-      "tier": "media",
-      "archive": false
-    },
-    {
-      "category": "Energía",
-      "image": "energy",
-      "source": "WIRED en español",
-      "date": "2026-12-15",
-      "title": "Cuánta energía se necesita para hacer realidad el sueño de Musk de crear un centro de datos en el espacio",
-      "summary": "Aunque la promesa de una energía solar abundante implica que el funcionamiento de los centros de datos en el espacio sería gratuito,…",
-      "url": "https://es.wired.com/articulos/cuanta-energia-se-necesita-para-hacer-realidad-el-sueno-de-musk-de-crear-un-centro-de-datos-en-el-espacio",
-      "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-26",
+      "verified": "2026-12-27",
       "tier": "media",
       "archive": false
     }
   ],
   "market_series_checked": {
-    "dolar": "2026-12-26",
-    "euro": "2026-12-26",
-    "uf": "2026-12-26",
-    "utm": "2026-12-26"
+    "dolar": "2026-12-27",
+    "euro": "2026-12-27",
+    "uf": "2026-12-27",
+    "utm": "2026-12-27"
   }
 }
 ;
