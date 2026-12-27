@@ -2,7 +2,7 @@ window.NAHUEL_PUBLIC_DATA={
   "market_checked": "2026-12-27",
   "news_checked": "2026-12-27",
   "market_status": "BCCh oficial · 4/4 comprobados · 4/4 por API. Se conservan valores previos cuando no hay confirmación.",
-  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 14 nuevas incorporadas; 43 enlaces comprobados; 19/25 fuentes con enlaces detectados.",
+  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 13 nuevas incorporadas; 42 enlaces comprobados; 19/25 fuentes con enlaces detectados.",
   "market": {
     "dolar": [
       {
