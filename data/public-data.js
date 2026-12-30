@@ -2,7 +2,7 @@ window.NAHUEL_PUBLIC_DATA={
   "market_checked": "2026-12-29",
   "news_checked": "2026-12-29",
   "market_status": "BCCh oficial · 4/4 comprobados · 4/4 por API. Se conservan valores previos cuando no hay confirmación.",
-  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 13 nuevas incorporadas; 42 enlaces comprobados; 19/25 fuentes con enlaces detectados.",
+  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 12 nuevas incorporadas; 41 enlaces comprobados; 18/25 fuentes con enlaces detectados.",
   "market": {
     "dolar": [
       {
@@ -591,6 +591,20 @@ window.NAHUEL_PUBLIC_DATA={
   },
   "news": [
     {
+      "category": "Energía",
+      "image": "energy",
+      "source": "Coordinador Eléctrico Nacional",
+      "date": "2026-12-29",
+      "title": "Coordinador Eléctrico Nacional llama a acelerar la incorporación de tecnologías que fortalezcan la seguridad de la red",
+      "summary": "Existe 2.000 MW de baterías que podrían realizar el proceso de verificación.",
+      "url": "https://www.coordinador.cl/novedades/coordinador-electrico-nacional-llama-a-acelerar-la-incorporacion-de-tecnologias-que-fortalezcan-la-seguridad-de-la-red",
+      "excerpt": true,
+      "lang": "es",
+      "verified": "2026-12-29",
+      "tier": "official",
+      "archive": false
+    },
+    {
       "category": "Construcción",
       "image": "newsbuilding",
       "source": "WIRED en español",
@@ -602,20 +616,6 @@ window.NAHUEL_PUBLIC_DATA={
       "lang": "es",
       "verified": "2026-12-29",
       "tier": "media",
-      "archive": false
-    },
-    {
-      "category": "Energía",
-      "image": "energy",
-      "source": "Coordinador Eléctrico Nacional",
-      "date": "2026-12-28",
-      "title": "Coordinador Eléctrico levanta restricciones preventivas a 16 centrales PMGD que adecuaron sistemas de protección",
-      "summary": "Esto da cuenta del trabajo conjunto entre los titulares de las iniciativas, empresas distribuidoras y el Coordinador.",
-      "url": "https://www.coordinador.cl/novedades/coordinador-electrico-levanta-restricciones-preventivas-a-16-centrales-pmgd-que-adecuaron-sistemas-de-proteccion",
-      "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-29",
-      "tier": "official",
       "archive": false
     },
     {
@@ -700,6 +700,20 @@ window.NAHUEL_PUBLIC_DATA={
       "lang": "es",
       "editorial": true,
       "verified": "2026-12-16",
+      "archive": false
+    },
+    {
+      "category": "Energía",
+      "image": "energy",
+      "source": "Coordinador Eléctrico Nacional",
+      "date": "2026-12-28",
+      "title": "Coordinador Eléctrico levanta restricciones preventivas a 16 centrales PMGD que adecuaron sistemas de protección",
+      "summary": "Esto da cuenta del trabajo conjunto entre los titulares de las iniciativas, empresas distribuidoras y el Coordinador.",
+      "url": "https://www.coordinador.cl/novedades/coordinador-electrico-levanta-restricciones-preventivas-a-16-centrales-pmgd-que-adecuaron-sistemas-de-proteccion",
+      "excerpt": true,
+      "lang": "es",
+      "verified": "2026-12-29",
+      "tier": "official",
       "archive": false
     },
     {
@@ -1022,20 +1036,6 @@ window.NAHUEL_PUBLIC_DATA={
       "lang": "es",
       "verified": "2026-12-29",
       "tier": "media",
-      "archive": false
-    },
-    {
-      "category": "Normativa",
-      "image": "newsnorm",
-      "source": "IEEE Spectrum",
-      "date": "2026-12-16",
-      "title": "Meet the IEEE Future Tech Explorers Challenge Champions",
-      "summary": "The winning projects for kids cover robotics and renewable energy",
-      "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
-      "excerpt": true,
-      "lang": "en",
-      "verified": "2026-12-29",
-      "tier": "sector",
       "archive": false
     }
   ],
