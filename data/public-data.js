@@ -1,10 +1,14 @@
 window.NAHUEL_PUBLIC_DATA={
-  "market_checked": "2026-12-29",
-  "news_checked": "2026-12-29",
+  "market_checked": "2026-12-30",
+  "news_checked": "2026-12-30",
   "market_status": "BCCh oficial · 4/4 comprobados · 4/4 por API. Se conservan valores previos cuando no hay confirmación.",
-  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 12 nuevas incorporadas; 41 enlaces comprobados; 18/25 fuentes con enlaces detectados.",
+  "news_status": "32 noticias de los últimos 30 días · 0 de archivo (31–90 días). 18 nuevas incorporadas; 47 enlaces comprobados; 20/25 fuentes con enlaces detectados.",
   "market": {
     "dolar": [
+      {
+        "date": "2026-12-30",
+        "value": 1021.95
+      },
       {
         "date": "2026-12-29",
         "value": 1019.27
@@ -168,6 +172,10 @@ window.NAHUEL_PUBLIC_DATA={
     ],
     "euro": [
       {
+        "date": "2026-12-30",
+        "value": 1086.83
+      },
+      {
         "date": "2026-12-29",
         "value": 1087.22
       },
@@ -329,6 +337,10 @@ window.NAHUEL_PUBLIC_DATA={
       }
     ],
     "uf": [
+      {
+        "date": "2026-12-30",
+        "value": 41670.46
+      },
       {
         "date": "2026-12-29",
         "value": 41662.42
@@ -504,10 +516,6 @@ window.NAHUEL_PUBLIC_DATA={
       {
         "date": "2026-11-16",
         "value": 41343.55
-      },
-      {
-        "date": "2026-11-15",
-        "value": 41336.67
       }
     ],
     "utm": [
@@ -591,31 +599,59 @@ window.NAHUEL_PUBLIC_DATA={
   },
   "news": [
     {
-      "category": "Energía",
-      "image": "energy",
-      "source": "Coordinador Eléctrico Nacional",
-      "date": "2026-12-29",
-      "title": "Coordinador Eléctrico Nacional llama a acelerar la incorporación de tecnologías que fortalezcan la seguridad de la red",
-      "summary": "Existe 2.000 MW de baterías que podrían realizar el proceso de verificación.",
-      "url": "https://www.coordinador.cl/novedades/coordinador-electrico-nacional-llama-a-acelerar-la-incorporacion-de-tecnologias-que-fortalezcan-la-seguridad-de-la-red",
+      "category": "Normativa",
+      "image": "newsnorm",
+      "source": "SEC Chile",
+      "date": "2026-12-30",
+      "title": "SEC intensifica fiscalización de Fiestas de Año Nuevo para evitar accidentes",
+      "summary": "Una completa fiscalización a las instalaciones eléctricas y de combustibles del recinto de Espacio Riesco, en la comuna de Huechuraba, donde se…",
+      "url": "https://www.sec.cl/sec-intensifica-fiscalizacion-de-fiestas-de-ano-nuevo-para-evitar-accidentes",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "official",
+      "archive": false
+    },
+    {
+      "category": "Energía",
+      "image": "energy",
+      "source": "WIRED en español",
+      "date": "2026-12-30",
+      "title": "Cadillac ESCALADE IQ: la potencia eléctrica toma una nueva dimensión",
+      "summary": "Cadillac ESCALADE IQ es una SUV de gran formato que combina diseño de vanguardia, tecnología automotriz de última generación y un interior…",
+      "url": "https://es.wired.com/articulos/cadillac-escalade-iq-la-potencia-electrica-toma-una-nueva-dimension",
+      "excerpt": true,
+      "lang": "es",
+      "verified": "2026-12-30",
+      "tier": "media",
       "archive": false
     },
     {
       "category": "Construcción",
       "image": "newsbuilding",
-      "source": "WIRED en español",
-      "date": "2026-12-29",
-      "title": "La vida digital de Cuba pasa entre cortinas de humo y desamparo tras el ataque de EE UU",
-      "summary": "En medio de apagones, conexiones precarias y el silencio de los medios oficiales, los habitantes de La Habana recurren a WhatsApp y…",
-      "url": "https://es.wired.com/articulos/la-vida-digital-de-cuba-tras-el-ataque-de-eeuu",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-30",
+      "title": "Exciting Engineering Milestones to Look for in 2027",
+      "summary": "Fusion reactors, the end of the leap second, and more",
+      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
       "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-29",
-      "tier": "media",
+      "lang": "en",
+      "verified": "2026-12-30",
+      "tier": "sector",
+      "archive": false
+    },
+    {
+      "category": "IA",
+      "image": "newsai",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-29",
+      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+      "summary": "AI can shorten failure analysis timelines while experts stay in control",
+      "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+      "excerpt": true,
+      "lang": "en",
+      "verified": "2026-12-30",
+      "tier": "sector",
       "archive": false
     },
     {
@@ -628,36 +664,8 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.coordinador.cl/novedades/coordinador-electrico-nacional-restablece-funcionamiento-de-plataforma-de-gestion-de-proyectos-tras-incidente-de-ciberseguridad",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "official",
-      "archive": false
-    },
-    {
-      "category": "IA",
-      "image": "newsai",
-      "source": "IEEE Spectrum",
-      "date": "2026-12-26",
-      "title": "Why Analog AI Chips Could Tame Data Center Energy",
-      "summary": "Engineers repurpose the low-power tech for large language models",
-      "url": "https://spectrum.ieee.org/analog-ai-chips",
-      "excerpt": true,
-      "lang": "en",
-      "verified": "2026-12-29",
-      "tier": "sector",
-      "archive": false
-    },
-    {
-      "category": "Normativa",
-      "image": "newsnorm",
-      "source": "IEEE Spectrum",
-      "date": "2026-12-22",
-      "title": "Recurrent Neural Networks Are Making a Comeback",
-      "summary": "Recurrent neural networks are making a comeback in 2027",
-      "url": "https://spectrum.ieee.org/recurrent-neural-network",
-      "excerpt": true,
-      "lang": "en",
-      "verified": "2026-12-29",
-      "tier": "sector",
       "archive": false
     },
     {
@@ -706,13 +714,55 @@ window.NAHUEL_PUBLIC_DATA={
       "category": "Energía",
       "image": "energy",
       "source": "Coordinador Eléctrico Nacional",
+      "date": "2026-12-29",
+      "title": "Coordinador Eléctrico Nacional llama a acelerar la incorporación de tecnologías que fortalezcan la seguridad de la red",
+      "summary": "Existe 2.000 MW de baterías que podrían realizar el proceso de verificación.",
+      "url": "https://www.coordinador.cl/novedades/coordinador-electrico-nacional-llama-a-acelerar-la-incorporacion-de-tecnologias-que-fortalezcan-la-seguridad-de-la-red",
+      "excerpt": true,
+      "lang": "es",
+      "verified": "2026-12-30",
+      "tier": "official",
+      "archive": false
+    },
+    {
+      "category": "Construcción",
+      "image": "newsbuilding",
+      "source": "WIRED en español",
+      "date": "2026-12-29",
+      "title": "La vida digital de Cuba pasa entre cortinas de humo y desamparo tras el ataque de EE UU",
+      "summary": "En medio de apagones, conexiones precarias y el silencio de los medios oficiales, los habitantes de La Habana recurren a WhatsApp y…",
+      "url": "https://es.wired.com/articulos/la-vida-digital-de-cuba-tras-el-ataque-de-eeuu",
+      "excerpt": true,
+      "lang": "es",
+      "verified": "2026-12-30",
+      "tier": "media",
+      "archive": false
+    },
+    {
+      "category": "Energía",
+      "image": "energy",
+      "source": "CNE",
+      "date": "2026-12-28",
+      "title": "Actualizamos el trámite para solicitar autorización de obras de transmisión fuera de la planificación",
+      "summary": "La actualización permite a los interesados acceder a información sobre el procedimiento para solicitar la autorización de ejecución de obras de transmisión…",
+      "url": "https://www.cne.cl/prensa/prensa-2026/12-diciembre-2026/actualizamos-el-tramite-para-solicitar-autorizacion-de-obras-de-transmision-fuera-de-la-planificacion",
+      "excerpt": true,
+      "lang": "es",
+      "verified": "2026-12-30",
+      "tier": "official",
+      "archive": false
+    },
+    {
+      "category": "Energía",
+      "image": "energy",
+      "source": "Coordinador Eléctrico Nacional",
       "date": "2026-12-28",
       "title": "Coordinador Eléctrico levanta restricciones preventivas a 16 centrales PMGD que adecuaron sistemas de protección",
       "summary": "Esto da cuenta del trabajo conjunto entre los titulares de las iniciativas, empresas distribuidoras y el Coordinador.",
       "url": "https://www.coordinador.cl/novedades/coordinador-electrico-levanta-restricciones-preventivas-a-16-centrales-pmgd-que-adecuaron-sistemas-de-proteccion",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "official",
       "archive": false
     },
@@ -726,8 +776,22 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/todo-lo-que-sabemos-sobre-el-ataque-de-estados-unidos-a-cuba",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "media",
+      "archive": false
+    },
+    {
+      "category": "IA",
+      "image": "newsai",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-26",
+      "title": "Why Analog AI Chips Could Tame Data Center Energy",
+      "summary": "Engineers repurpose the low-power tech for large language models",
+      "url": "https://spectrum.ieee.org/analog-ai-chips",
+      "excerpt": true,
+      "lang": "en",
+      "verified": "2026-12-30",
+      "tier": "sector",
       "archive": false
     },
     {
@@ -740,7 +804,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.coordinador.cl/novedades/coordinador-adopta-medidas-preventivas-para-resguardar-la-seguridad-del-sistema-ante-acelerada-transformacion-tecnologica",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "official",
       "archive": false
     },
@@ -754,7 +818,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/probe-hermes-un-agente-de-ia-que-es-extremadamente-proactivo-me-da-miedo",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "media",
       "archive": false
     },
@@ -768,7 +832,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "sector",
       "archive": false
     },
@@ -782,7 +846,21 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
+      "tier": "sector",
+      "archive": false
+    },
+    {
+      "category": "Normativa",
+      "image": "newsnorm",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-22",
+      "title": "Recurrent Neural Networks Are Making a Comeback",
+      "summary": "Recurrent neural networks are making a comeback in 2027",
+      "url": "https://spectrum.ieee.org/recurrent-neural-network",
+      "excerpt": true,
+      "lang": "en",
+      "verified": "2026-12-30",
       "tier": "sector",
       "archive": false
     },
@@ -796,7 +874,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.technologyreview.es/article/los-articulos-mas-leidos-de-2026-abordan-el-auge-de-la-ia-y-el-rechazo-a-los-centros-de-datos",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "media",
       "archive": false
     },
@@ -810,7 +888,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.cne.cl/prensa/prensa-2026/12-diciembre-2026/autoridades-de-energia-y-cne-abordan-prioridades-regulatorias-del-sector-electrico-para-2027",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "official",
       "archive": false
     },
@@ -824,7 +902,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.technologyreview.es/article/la-colaboracion-entre-corporaciones-y-startups-como-eje-para-impulsar-el-futuro-del-sistema-energetico",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "media",
       "archive": false
     },
@@ -838,7 +916,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/la-expansion-de-la-ia-lleva-a-barcelona-a-frenar-la-instalacion-de-nuevos-centros-de-datos",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "media",
       "archive": false
     },
@@ -852,7 +930,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/las-6-cosas-que-mas-nos-impresionaron-del-gitex-2026-en-dubai-de-los-robots-que-hacen-la-cama-a-los-mapas-que-predicen-incendios",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "media",
       "archive": false
     },
@@ -866,7 +944,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/una-peticion-en-changeorg-busca-frenar-los-centros-de-datos-en-queretaro",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "media",
       "archive": false
     },
@@ -880,7 +958,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "sector",
       "archive": false
     },
@@ -894,7 +972,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "sector",
       "archive": false
     },
@@ -908,7 +986,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.technologyreview.es/article/los-centros-de-datos-de-ia-recurren-a-motores-de-gas-que-disparan-las-emisiones-de-metano",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "media",
       "archive": false
     },
@@ -922,7 +1000,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://standards.ieee.org/beyond-standards/from-principles-to-practice-understanding-ieee-7014",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "official",
       "archive": false
     },
@@ -936,7 +1014,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://www.cne.cl/prensa/prensa-2026/12-diciembre-2026/secretario-ejecutivo-de-la-cne-tiene-una-destacada-participacion-en-encuentro-internacional-sobre-regulacion-y-transicion-energetica-en-paris/print",
       "excerpt": true,
       "lang": "en",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "official",
       "archive": false
     },
@@ -950,7 +1028,7 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/aston-martin-rompio-su-acuerdo-de-f1-con-un-fabricante-de-drones-militares-tras-revelarse-sus-vinculos-con-israel",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "media",
       "archive": false
     },
@@ -964,86 +1042,16 @@ window.NAHUEL_PUBLIC_DATA={
       "url": "https://es.wired.com/articulos/solsticio-de-diciembre-de-2026-todo-lo-que-debes-saber-sobre-este-fenomeno-astronomico",
       "excerpt": true,
       "lang": "es",
-      "verified": "2026-12-29",
-      "tier": "media",
-      "archive": false
-    },
-    {
-      "category": "Construcción",
-      "image": "newsbuilding",
-      "source": "CNE",
-      "date": "2026-12-16",
-      "title": "Chile y Bolivia avanzan en integración energética con participación de la Comisión Nacional de Energía",
-      "summary": "La Comisión Nacional de Energía (CNE) participó en el Diálogo Público-Privado de Alto Nivel entre Chile y Bolivia, realizado el miércoles 16…",
-      "url": "https://www.cne.cl/prensa/prensa-2026/12-diciembre-2026/chile-y-bolivia-avanzan-en-integracion-energetica-con-participacion-de-la-comision-nacional-de-energia/print",
-      "excerpt": true,
-      "lang": "en",
-      "verified": "2026-12-29",
-      "tier": "official",
-      "archive": false
-    },
-    {
-      "category": "Energía",
-      "image": "energy",
-      "source": "SEC Chile",
-      "date": "2026-12-16",
-      "title": "SEC invita a ciudadanía a activar su Casilla Única ante el inicio de notificaciones digitales el próximo mes",
-      "summary": "La Superintendencia de Electricidad y Combustibles, SEC, llamó a la ciudadanía, especialmente a aquellos que realizan gestiones ante dicho organismo, a activar…",
-      "url": "https://www.sec.cl/sec-invita-a-ciudadania-a-activar-su-casilla-unica-ante-el-inicio-de-notificaciones-digitales-el-proximo-mes",
-      "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-29",
-      "tier": "official",
-      "archive": false
-    },
-    {
-      "category": "Energía",
-      "image": "energy",
-      "source": "WIRED en español",
-      "date": "2026-12-16",
-      "title": "La ambiciosa apuesta de Meta por los centros de datos no está saliendo según lo previsto",
-      "summary": "Según documentos internos, Meta no alcanzará uno de sus objetivos de capacidad informática para 2026, mientras que la llegada de exejecutivos de…",
-      "url": "https://es.wired.com/articulos/la-ambiciosa-apuesta-de-meta-por-los-centros-de-datos-no-esta-saliendo-segun-lo-previsto",
-      "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-29",
-      "tier": "media",
-      "archive": false
-    },
-    {
-      "category": "IA",
-      "image": "newsai",
-      "source": "WIRED en español",
-      "date": "2026-12-16",
-      "title": "La IA ya nos está ayudando a descubrir nuevos superconductores, los materiales clave para la computación del futuro",
-      "summary": "Investigadores de la Universidad de Cornell utilizaron IA para descubrir una nueva familia de superconductores e identificar más de 1,000 candidatos.",
-      "url": "https://es.wired.com/articulos/la-ia-ya-nos-esta-ayudando-a-descubrir-nuevos-superconductores-los-materiales-clave-para-la-computacion-del-futuro",
-      "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-29",
-      "tier": "media",
-      "archive": false
-    },
-    {
-      "category": "IA",
-      "image": "newsai",
-      "source": "WIRED en español",
-      "date": "2026-12-16",
-      "title": "Rusia utilizó IA para reclutar a latinoamericanos y enviarlos a la guerra, revela Anthropic",
-      "summary": "La operación de reclutamiento identificada por Anthropic involucró a ciudadanos de América Latina, África, Asia y Europa del Este mediante falsas promesas…",
-      "url": "https://es.wired.com/articulos/rusia-utilizo-ia-para-reclutar-a-latinoamericanos-y-enviarlos-a-la-guerra-revela-anthropic",
-      "excerpt": true,
-      "lang": "es",
-      "verified": "2026-12-29",
+      "verified": "2026-12-30",
       "tier": "media",
       "archive": false
     }
   ],
   "market_series_checked": {
-    "dolar": "2026-12-29",
-    "euro": "2026-12-29",
-    "uf": "2026-12-29",
-    "utm": "2026-12-29"
+    "dolar": "2026-12-30",
+    "euro": "2026-12-30",
+    "uf": "2026-12-30",
+    "utm": "2026-12-30"
   }
 }
 ;
